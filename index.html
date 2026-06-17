@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Frontend Engineer</title>
+<meta name="description" content="静かな情熱でつくる、フロントエンドエンジニアのポートフォリオサイトです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#hero" class="header__logo">Portfolio</a>
+    <nav class="nav" id="nav">
+      <ul class="nav__list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section id="hero" class="hero">
+    <div class="hero__inner">
+      <p class="hero__label">PORTFOLIO</p>
+
+      <div class="hero__copy">
+        <h1 class="hero__heading">静かな情熱で<br>つくる</h1>
+      </div>
+
+      <div class="hero__line" aria-hidden="true"></div>
+
+      <p class="hero__role">Frontend Engineer / Creative Developer</p>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <section id="about" class="about fade-in">
+    <div class="container about__inner">
+      <div class="about__image">
+        <img src="assets/images/profile-placeholder.svg" alt="プロフィール画像" width="400" height="400" loading="lazy">
+      </div>
+      <div class="about__content">
+        <h2 class="section-title"><span class="section-title__en">About</span>自己紹介</h2>
+        <p>はじめまして。Webサイトやアプリケーションの制作を行っているフロントエンドエンジニアです。使う人の心に静かに寄り添うデザインと、確かな機能性を兼ね備えたものづくりを大切にしています。</p>
+        <p>余白や「間」を大切にした和の美意識を、現代的なインターフェースに落とし込むことを得意としています。一つひとつの体験に丁寧に向き合いながら、長く愛されるプロダクトを目指して制作に取り組んでいます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills fade-in">
+    <div class="container">
+      <h2 class="section-title"><span class="section-title__en">Skills</span>スキル</h2>
+      <ul class="skills__list">
+        <li class="skills__item" data-level="90">
+          <div class="skills__head"><span class="skills__name">HTML / CSS</span><span class="skills__percent">90%</span></div>
+          <div class="skills__bar"><span class="skills__bar-fill"></span></div>
+        </li>
+        <li class="skills__item" data-level="85">
+          <div class="skills__head"><span class="skills__name">JavaScript</span><span class="skills__percent">85%</span></div>
+          <div class="skills__bar"><span class="skills__bar-fill"></span></div>
+        </li>
+        <li class="skills__item" data-level="80">
+          <div class="skills__head"><span class="skills__name">React</span><span class="skills__percent">80%</span></div>
+          <div class="skills__bar"><span class="skills__bar-fill"></span></div>
+        </li>
+        <li class="skills__item" data-level="80">
+          <div class="skills__head"><span class="skills__name">Next.js</span><span class="skills__percent">80%</span></div>
+          <div class="skills__bar"><span class="skills__bar-fill"></span></div>
+        </li>
+        <li class="skills__item" data-level="70">
+          <div class="skills__head"><span class="skills__name">TypeScript</span><span class="skills__percent">70%</span></div>
+          <div class="skills__bar"><span class="skills__bar-fill"></span></div>
+        </li>
+        <li class="skills__item" data-level="65">
+          <div class="skills__head"><span class="skills__name">Node.js</span><span class="skills__percent">65%</span></div>
+          <div class="skills__bar"><span class="skills__bar-fill"></span></div>
+        </li>
+        <li class="skills__item" data-level="75">
+          <div class="skills__head"><span class="skills__name">Figma</span><span class="skills__percent">75%</span></div>
+          <div class="skills__bar"><span class="skills__bar-fill"></span></div>
+        </li>
+        <li class="skills__item" data-level="85">
+          <div class="skills__head"><span class="skills__name">Git / GitHub</span><span class="skills__percent">85%</span></div>
+          <div class="skills__bar"><span class="skills__bar-fill"></span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="works" class="works fade-in">
+    <div class="container">
+      <h2 class="section-title"><span class="section-title__en">Works</span>制作実績</h2>
+      <div class="works__grid">
+        <article class="works__card">
+          <div class="works__thumb">
+            <img src="assets/images/work-surechiga.svg" alt="すれちがアプリのイメージ画像" width="640" height="420" loading="lazy">
+          </div>
+          <div class="works__body">
+            <h3 class="works__title">すれちがアプリ</h3>
+            <p class="works__desc">すれ違った人とゆるく繋がれる、位置情報を活用したマッチングアプリ。日常の中の小さな偶然をきっかけに、新しい出会いが生まれることをコンセプトに開発しました。</p>
+            <ul class="works__tags">
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>Supabase</li>
+            </ul>
+            <a href="#" class="works__link">詳しく見る &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact fade-in">
+    <div class="container">
+      <h2 class="section-title"><span class="section-title__en">Contact</span>お問い合わせ</h2>
+      <p class="contact__lead">お仕事のご依頼やご相談など、お気軽にお問い合わせください。</p>
+
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form__row">
+          <label for="name">お名前</label>
+          <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+        </div>
+        <div class="form__row">
+          <label for="email">メールアドレス</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+        </div>
+        <div class="form__row">
+          <label for="subject">件名</label>
+          <input type="text" id="subject" name="subject" placeholder="お仕事のご相談">
+        </div>
+        <div class="form__row">
+          <label for="message">本文</label>
+          <textarea id="message" name="message" rows="6" placeholder="お問い合わせ内容をご記入ください" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary">送信する</button>
+        <p class="contact__note" id="contactNote" role="status" hidden>※現在このフォームに送信機能は実装されていません。</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="footer__logo">Portfolio</p>
+    <small>&copy; 2026 All Rights Reserved.</small>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

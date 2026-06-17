@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="プロフィール画像プレースホルダー">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F0E9DD"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="184" fill="none" stroke="#B8974A" stroke-width="2"/>
+  <circle cx="200" cy="158" r="62" fill="#1C1C1C"/>
+  <path d="M86 340c0-72 51-122 114-122s114 50 114 122" fill="#1C1C1C"/>
+  <path d="M40 200a160 160 0 0 1 320 0" fill="none" stroke="#C0392B" stroke-width="3" stroke-dasharray="2 10" opacity="0.6"/>
+</svg>

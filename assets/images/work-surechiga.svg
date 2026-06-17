@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="すれちがアプリ イメージ">
+  <rect width="640" height="420" fill="#F7F3ED"/>
+  <rect x="0" y="0" width="640" height="420" fill="#1C1C1C" opacity="0.02"/>
+
+  <!-- 左側スマートフォンモックアップ -->
+  <g>
+    <rect x="120" y="70" width="160" height="280" rx="20" fill="#1C1C1C"/>
+    <rect x="132" y="92" width="136" height="236" rx="4" fill="#F7F3ED"/>
+    <circle cx="170" cy="180" r="22" fill="#C0392B"/>
+    <circle cx="230" cy="240" r="22" fill="#B8974A"/>
+    <path d="M170 180 L230 240" stroke="#8A8A8A" stroke-width="2" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- 右側スマートフォンモックアップ -->
+  <g>
+    <rect x="360" y="70" width="160" height="280" rx="20" fill="#1C1C1C"/>
+    <rect x="372" y="92" width="136" height="236" rx="4" fill="#F7F3ED"/>
+    <circle cx="410" cy="240" r="22" fill="#C0392B"/>
+    <circle cx="470" cy="180" r="22" fill="#B8974A"/>
+    <path d="M410 240 L470 180" stroke="#8A8A8A" stroke-width="2" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- すれ違いを示す中央の線 -->
+  <path d="M250 210 L390 210" stroke="#C0392B" stroke-width="2"/>
+  <text x="320" y="40" text-anchor="middle" font-family="'Noto Serif JP', serif" font-size="24" letter-spacing="2" fill="#1C1C1C">すれちが</text>
+</svg>
